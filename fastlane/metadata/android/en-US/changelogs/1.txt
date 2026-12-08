@@ -1,0 +1,10 @@
+First public release (1.0)
+
+Everything that matters is already here: notifications to danmaku, style and content switches, app allow/block lists, and full localization with RTL support.
+
+· Notification capture: reads system notifications, filters by app, turns them into danmaku
+· Styling: opacity, text size, speed, vertical position, text color, outline, background, HDR brightness
+· Content switches: icon, app name, title, subtext, sender and body each toggleable
+· Multi-row layout avoids overlap; identical content within 3 seconds is de-duplicated
+· 15 languages, including Arabic, Persian, Urdu and Hebrew (all RTL)
+· No INTERNET permission; notification content never leaves the device

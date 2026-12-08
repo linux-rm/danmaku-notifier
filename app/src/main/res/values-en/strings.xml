@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Danmaku Notifier</string>
+    <string name="access_label">Danmaku Notifier keep-alive</string>
+    <string name="access_desc">Used only to stay running in the background: the danmaku layer is rebuilt if the system clears it. It never reads screen content or simulates taps.</string>
+
+    <string name="main_switch_title">Danmaku switch</string>
+    <string name="preview_app">Outlook</string>
+    <string name="preview_group">linux rm</string>
+    <string name="preview_sub">linux-rm@outlook.com</string>
+    <string name="preview_text">New friend • Nice to meet you</string>
+    <string name="title_separator">" | "</string>
+
+    <string name="permission_section">Permissions</string>
+    <string name="permission_all_ok">All set</string>
+    <string name="permission_some_missing">Some permissions missing</string>
+    <string name="notify_access_title">Notification access</string>
+    <string name="notify_access_granted">Granted, notifications can be read</string>
+    <string name="notify_access_denied">Not granted, notifications can\'t be read</string>
+    <string name="notif_post_title">Notification permission</string>
+    <string name="notif_post_channel_denied">Some notification channels are off, please re-enable them</string>
+    <string name="notif_post_granted">Allowed, foreground service notification can show</string>
+    <string name="notif_post_denied">Not allowed, foreground service notification is hidden</string>
+    <string name="overlay_title">Display over other apps</string>
+    <string name="overlay_granted">Granted, danmaku can show</string>
+    <string name="overlay_denied">Not granted, danmaku can\'t show</string>
+    <string name="keepalive_title">Background keep-alive</string>
+    <string name="keepalive_on">On, process stays resident</string>
+    <string name="keepalive_off">Off, may be killed in the background</string>
+    <string name="battery_title">Ignore battery optimization</string>
+    <string name="battery_on">Set, no battery restrictions</string>
+    <string name="battery_off">Not set, may be interrupted by battery saver</string>
+    <string name="action_enabled">On</string>
+    <string name="action_enable">Open settings</string>
+    <string name="action_grant">Grant</string>
+    <string name="action_must_grant">Required</string>
+
+    <string name="scope_title">Applies to</string>
+    <string name="test_danmaku">Test danmaku</string>
+    <string name="toast_post_failed">Failed to post notification</string>
+    <string name="test_sender">linux-rm</string>
+    <string name="test_conversation">Family group</string>
+    <string name="test_channel_name">Test notifications</string>
+    <string name="test_channel_desc">Sample notification posted from this channel when you tap Test danmaku</string>
+    <string name="toast_keep_one">Keep at least one content item</string>
+    <string name="toast_no_overlay">Overlay permission missing; danmaku can\'t show</string>
+    <string name="toast_no_link_app">No app can open this link</string>
+    <string name="toast_no_mail_app">No mail app; copied %1$s</string>
+    <string name="toast_overlay_manual">Enable the overlay permission in system settings</string>
+
+    <string name="style_section">Danmaku style</string>
+    <string name="style_summary">Opacity %1$d · Size %2$dsp</string>
+    <string name="slider_alpha">Opacity</string>
+    <string name="slider_text_size">Text size</string>
+    <string name="slider_speed">Scroll speed</string>
+    <string name="speed_value">%1$d dp/s</string>
+    <string name="slider_position">Vertical position</string>
+    <string name="slider_border">Outline width</string>
+    <string name="hdr_title">HDR highlight</string>
+    <string name="hdr_unsupported">Not supported on this device (needs Android 14+ and an HDR screen)</string>
+    <string name="hdr_off">Off</string>
+    <string name="hdr_on">On, danmaku is brighter</string>
+    <string name="hdr_on_no_hdr_screen">On, but this screen has no HDR; takes effect on an HDR screen</string>
+    <string name="color_text">Text color</string>
+    <string name="color_border">Text outline color</string>
+    <string name="color_bg">Background color</string>
+    <string name="no_border">No outline</string>
+    <string name="transparent_bg">Transparent</string>
+
+    <string name="display_section">Show</string>
+    <string name="show_icon">App icon</string>
+    <string name="show_icon_summary">Show the app icon left of the danmaku</string>
+    <string name="title_parts">Title parts</string>
+    <string name="title_parts_summary">App name, title and subtitle are toggleable; conversation always shown</string>
+    <string name="part_app">App name</string>
+    <string name="part_app_summary">e.g. Messages</string>
+    <string name="part_title">Notification title</string>
+    <string name="part_title_summary">The notification\'s own title</string>
+    <string name="part_sub">Subtitle</string>
+    <string name="part_sub_summary">The notification\'s subText</string>
+    <string name="show_text">Notification content</string>
+    <string name="show_text_summary">Sender and body are toggleable separately</string>
+    <string name="part_sender">Sender</string>
+    <string name="part_sender_summary">The message sender</string>
+    <string name="part_text">Body</string>
+    <string name="part_text_summary">The notification body text</string>
+    <string name="expand">Expand</string>
+    <string name="collapse">Collapse</string>
+
+    <string name="about_title">About</string>
+    <string name="about_summary">Version, updates and open-source licenses</string>
+    <string name="about_version">Version %1$s</string>
+    <string name="about_check_update">Check for updates</string>
+    <string name="about_check_update_summary">See the latest version on Gitee</string>
+    <string name="about_license">Licenses</string>
+    <string name="about_email">Email</string>
+
+    <string name="guide_title">Turn on notification access</string>
+    <string name="guide_intro">Danmaku Notifier needs to read system notifications to turn them into danmaku.</string>
+    <string name="guide_step1">1. Find “Danmaku Notifier” in the list</string>
+    <string name="guide_step2">2. Turn on “Allow notification access”</string>
+    <string name="guide_step3">3. Tap “Allow” in the system dialog</string>
+    <string name="guide_tail">Come back to this page after enabling; the status updates automatically.</string>
+    <string name="guide_settings">Open settings</string>
+    <string name="guide_later">Later</string>
+
+    <string name="picker_title">Select apps</string>
+    <string name="picker_search_hint">Search…</string>
+    <string name="picker_no_apps">Cannot read the app list. Allow this app to access installed apps in system settings.</string>
+    <string name="picker_more">More</string>
+    <string name="picker_search">Search</string>
+    <string name="picker_show_system">Show system apps</string>
+    <string name="scope_all">All apps</string>
+    <string name="scope_include">Only selected apps</string>
+    <string name="scope_include_summary">Show danmaku only for selected apps</string>
+    <string name="scope_exclude">Exclude selected apps</string>
+    <string name="scope_exclude_summary">Selected apps won\'t show danmaku</string>
+    <string name="scope_summary_include">Only selected apps · selected: %1$d</string>
+    <string name="scope_summary_exclude">Excluding selected apps · selected: %1$d</string>
+
+    <string name="color_dialog_title">Select color</string>
+    <string name="hex_label">Hex</string>
+    <string name="channel_red">R</string>
+    <string name="channel_green">G</string>
+    <string name="channel_blue">B</string>
+    <string name="alpha_label">Opacity</string>
+    <string name="transparent_option">Transparent (no background)</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+
+    <string name="keepalive_channel_name">Background running</string>
+    <string name="keepalive_channel_desc">Keeps notification listening alive in the background</string>
+    <string name="keepalive_notif_title">Danmaku Notifier is running in the background</string>
+    <string name="keepalive_notif_text">Listening for notifications</string>
+</resources>

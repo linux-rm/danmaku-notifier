@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">弹幕通知器</string>
+    <string name="access_label">弹幕通知器后台保活</string>
+    <string name="access_desc">仅用于保持后台运行：弹幕层被系统清掉后会自动重建，不读取屏幕内容，也不模拟点击。</string>
+
+    <!-- 主界面 -->
+    <string name="main_switch_title">弹幕开关</string>
+    <string name="preview_app">Outlook</string>
+    <string name="preview_group">linux rm</string>
+    <string name="preview_sub">linux-rm@outlook.com</string>
+    <string name="preview_text">新朋友 • 很高兴认识你</string>
+    <string name="title_separator">" | "</string>
+
+    <string name="permission_section">权限</string>
+    <string name="permission_all_ok">已全部完成</string>
+    <string name="permission_some_missing">有权限未完成</string>
+    <string name="notify_access_title">通知使用权</string>
+    <string name="notify_access_granted">已授权，可读取通知</string>
+    <string name="notify_access_denied">未授权，无法读取通知</string>
+    <string name="notif_post_title">通知权限</string>
+    <string name="notif_post_channel_denied">部分通知渠道已关闭，请重新开启</string>
+    <string name="notif_post_granted">已允许，前台服务通知可显示</string>
+    <string name="notif_post_denied">未允许，前台服务通知会被隐藏</string>
+    <string name="overlay_title">悬浮窗权限</string>
+    <string name="overlay_granted">已授权，可显示弹幕</string>
+    <string name="overlay_denied">未授权，无法显示弹幕</string>
+    <string name="keepalive_title">后台保活</string>
+    <string name="keepalive_on">已开启，进程常驻</string>
+    <string name="keepalive_off">未开启，后台可能被系统清理</string>
+    <string name="battery_title">忽略电池优化</string>
+    <string name="battery_on">已设置，后台不受省电策略限制</string>
+    <string name="battery_off">未设置，后台可能被省电策略中断</string>
+    <string name="action_enabled">已开启</string>
+    <string name="action_enable">去设置</string>
+    <string name="action_grant">去授权</string>
+    <string name="action_must_grant">必须授权</string>
+
+    <string name="scope_title">适用范围</string>
+    <string name="test_danmaku">测试弹幕</string>
+    <string name="toast_post_failed">通知发送失败</string>
+    <string name="test_sender">linux-rm</string>
+    <string name="test_conversation">家人群</string>
+    <string name="test_channel_name">测试通知</string>
+    <string name="test_channel_desc">点“测试弹幕”后由此频道发出样例通知</string>
+    <string name="toast_keep_one">至少要保留一项显示内容</string>
+    <string name="toast_no_overlay">缺少悬浮窗权限，无法显示弹幕</string>
+    <string name="toast_no_link_app">没有可以打开该链接的应用</string>
+    <string name="toast_no_mail_app">没有邮件应用，已复制 %1$s</string>
+    <string name="toast_overlay_manual">请在系统设置里手动开启悬浮窗权限</string>
+
+    <string name="style_section">弹幕样式</string>
+    <string name="style_summary">透明度 %1$d · 字号 %2$dsp</string>
+    <string name="slider_alpha">透明度</string>
+    <string name="slider_text_size">字号</string>
+    <string name="slider_speed">滚动速度</string>
+    <string name="speed_value">%1$d dp/秒</string>
+    <string name="slider_position">垂直位置</string>
+    <string name="slider_border">描边宽度</string>
+    <string name="hdr_title">HDR 高亮</string>
+    <string name="hdr_unsupported">当前设备不支持（需 Android 14+ 且屏幕支持 HDR）</string>
+    <string name="hdr_off">已关闭</string>
+    <string name="hdr_on">已开启，弹幕更亮</string>
+    <string name="hdr_on_no_hdr_screen">已开启，但当前屏幕未启用 HDR，需在支持 HDR 的屏幕上才生效</string>
+    <string name="color_text">文字颜色</string>
+    <string name="color_border">文字描边颜色</string>
+    <string name="color_bg">背景颜色</string>
+    <string name="no_border">无描边</string>
+    <string name="transparent_bg">透明</string>
+
+    <string name="display_section">显示内容</string>
+    <string name="show_icon">通知图标</string>
+    <string name="show_icon_summary">在弹幕左侧显示应用图标</string>
+    <string name="title_parts">标题内容</string>
+    <string name="title_parts_summary">应用名、通知标题、副标题可分别开关；会话名始终显示</string>
+    <string name="part_app">应用名</string>
+    <string name="part_app_summary">如「短信」</string>
+    <string name="part_title">通知标题</string>
+    <string name="part_title_summary">通知自带的标题</string>
+    <string name="part_sub">副标题</string>
+    <string name="part_sub_summary">通知的 subText</string>
+    <string name="show_text">通知内容</string>
+    <string name="show_text_summary">发送者与正文可分别开关</string>
+    <string name="part_sender">发送者</string>
+    <string name="part_sender_summary">通知消息的 sender</string>
+    <string name="part_text">正文</string>
+    <string name="part_text_summary">通知正文文字</string>
+    <string name="expand">展开</string>
+    <string name="collapse">收起</string>
+
+    <string name="about_title">关于</string>
+    <string name="about_summary">版本信息、检查更新与开源许可</string>
+    <string name="about_version">版本 %1$s</string>
+    <string name="about_check_update">检查更新</string>
+    <string name="about_check_update_summary">前往 Gitee 查看最新版本</string>
+    <string name="about_license">许可</string>
+    <string name="about_email">邮箱</string>
+
+    <string name="guide_title">开启通知读取权限</string>
+    <string name="guide_intro">弹幕通知器需要读取系统通知，才能把通知变成弹幕。</string>
+    <string name="guide_step1">1. 在列表里找到「弹幕通知器」</string>
+    <string name="guide_step2">2. 打开「允许通知使用权」开关</string>
+    <string name="guide_step3">3. 在系统弹窗里点「允许」</string>
+    <string name="guide_tail">开启后回到本页，状态会自动更新。</string>
+    <string name="guide_settings">去设置</string>
+    <string name="guide_later">稍后</string>
+
+    <!-- 选择应用 -->
+    <string name="picker_title">选择应用</string>
+    <string name="picker_search_hint">搜索…</string>
+    <string name="picker_no_apps">无法读取应用列表，请在系统设置中允许本应用读取已安装应用</string>
+    <string name="picker_more">更多</string>
+    <string name="picker_search">搜索</string>
+    <string name="picker_show_system">显示系统应用</string>
+    <string name="scope_all">所有应用</string>
+    <string name="scope_include">仅选中的应用</string>
+    <string name="scope_include_summary">只对选中的应用显示弹幕</string>
+    <string name="scope_exclude">排除选中的应用</string>
+    <string name="scope_exclude_summary">选中的应用不显示弹幕</string>
+    <string name="scope_summary_include">仅选中的应用 · 已选 %1$d 个</string>
+    <string name="scope_summary_exclude">排除选中的应用 · 已选 %1$d 个</string>
+
+    <!-- 取色 -->
+    <string name="color_dialog_title">选择颜色</string>
+    <string name="hex_label">十六进制</string>
+    <string name="channel_red">红</string>
+    <string name="channel_green">绿</string>
+    <string name="channel_blue">蓝</string>
+    <string name="alpha_label">透明度</string>
+    <string name="transparent_option">透明（无背景）</string>
+    <string name="ok">确定</string>
+    <string name="cancel">取消</string>
+
+    <!-- 常驻通知 -->
+    <string name="keepalive_channel_name">后台运行</string>
+    <string name="keepalive_channel_desc">保持通知监听在后台运行</string>
+    <string name="keepalive_notif_title">弹幕通知器正在后台运行</string>
+    <string name="keepalive_notif_text">通知监听中</string>
+</resources>

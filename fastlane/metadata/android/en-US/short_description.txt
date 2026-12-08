@@ -1,0 +1,1 @@
+Notifications become scrolling danmaku on screen

@@ -1,0 +1,15 @@
+Danmaku Notifier turns your notifications into danmaku — the bullet comments that scroll across the top of a video — laid over whatever you are doing, without popups and without stealing focus.
+
+It reads notifications through the system notification listener and draws them on a non-touchable overlay at the top of the screen. Each notification gets its own row and slides from right to left, then disappears. No network access is involved at any point.
+
+What you can adjust:
+· Opacity, text size, scroll speed, vertical position
+· Text color, outline color and width, background color, HDR brightness
+· Which parts to show: app icon, app name, title, subtext, sender, body
+· Scope: all apps, only selected apps, or everything except selected apps
+
+Under the hood: the icon comes from the notification's large icon, the conversation avatar, or a letter avatar, falling back to the app icon; identical content within three seconds is de-duplicated; rows are allocated so overlapping danmaku never collide. The UI ships 15 languages, including Arabic, Persian, Urdu and Hebrew — the interface mirrors for RTL layouts while danmaku rows stay LTR so mixed-direction text keeps its reading order.
+
+Two system permissions are required: notification access (to read notifications) and an accessibility service (to draw the overlay; on Android 11 and below it falls back to the draw-over-other-apps permission). The app declares no INTERNET permission, collects nothing, and never uploads notification content — everything stays on the device.
+
+Free and open source software, licensed under GNU GPL v3.0. Source code is linked from the About screen.

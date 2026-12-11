@@ -117,4 +117,6 @@ The app does not request `INTERNET`, bundles no analytics or ad SDKs, and upload
 
 GNU General Public License v3.0 — see [LICENSE](LICENSE).
 
+Copyright (C) 2026 linux-rm
+
 ![](fastlane/metadata/android/en-US/images/phoneScreenshots/10.jpg)

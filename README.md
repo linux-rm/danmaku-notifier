@@ -117,4 +117,6 @@ app/src/main/java/com/linuxrm/danmaku/notifier/
 
 GNU General Public License v3.0，全文见 [LICENSE](LICENSE)。
 
+版权所有 (C) 2026 linux-rm
+
 ![](fastlane/metadata/android/zh-CN/images/phoneScreenshots/10.jpg)
